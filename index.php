@@ -7,7 +7,7 @@
 </head>
 
 <body>
-
+    <h1> je suis a la maison de moon oncle</h1>
     <?php
     // Vérification que le formulaire a été soumis
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
